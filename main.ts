@@ -366,3 +366,4 @@ await runBot({
     return orders;
   },
 });
+// A quiet closing note, added while the morning light was still deciding what colour to be.
